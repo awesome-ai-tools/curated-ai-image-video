@@ -133,6 +133,7 @@ AI models and platforms for creating images from text descriptions or other inpu
 
 | Tool | Description | Pricing | Links |
 |------|-------------|---------|-------|
+| **[AIBanner](https://www.aibanner.ai/)** | Generates banner images from text prompts and optional reference images, with tools for social banner sizing and cropping. | 5 trial credits; from $12/mo | [Pricing](https://www.aibanner.ai/pricing) |
 | **[Midjourney](https://www.midjourney.com)** | Industry-leading AI image generation known for artistic quality, coherent compositions, and photorealism. Available via Discord and web. | From $10/mo | [Docs](https://docs.midjourney.com/) |
 | **[DALL-E 3](https://openai.com/dall-e-3)** | OpenAI's latest image generation model with improved text rendering, prompt following, and safety features. Integrated into ChatGPT. | Via ChatGPT Plus ($20/mo) or API | [API](https://platform.openai.com/docs/guides/images) |
 | **[Stable Diffusion 3.5](https://stability.ai)** | Stability AI's latest open-weight image generation model with improved typography, prompt adherence, and quality. | Open weights + API access | [Hugging Face](https://huggingface.co/stabilityai) &bull; [API](https://platform.stability.ai/) |
