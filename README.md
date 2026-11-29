@@ -187,6 +187,7 @@ AI tools for generating music, sound effects, voice, and audio content.
 
 | Tool | Description | Pricing | Links |
 |------|-------------|---------|-------|
+| **[Flow Music AI](https://flowmusicai.pro/)** | Generates vocal songs and instrumentals from text prompts or original lyrics, with track previews and MP3 download. | From $14.98/mo | [Pricing](https://flowmusicai.pro/pricing) |
 | **[Suno](https://suno.com)** | AI music generation platform that creates full songs with vocals, instruments, and lyrics from text prompts. | Free tier + from $8/mo | [Website](https://suno.com) |
 | **[Udio](https://www.udio.com)** | AI music creation tool producing high-quality songs across genres with vocals and instrumentation from text descriptions. | Free tier + from $8/mo | [Website](https://www.udio.com) |
 | **[ElevenLabs](https://elevenlabs.io)** | Leading AI voice platform with ultra-realistic text-to-speech, voice cloning, dubbing, and sound effects generation. | Free tier + from $5/mo | [API](https://elevenlabs.io/docs) |
