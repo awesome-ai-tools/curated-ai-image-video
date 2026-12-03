@@ -109,6 +109,7 @@ Tools for generating videos from text, images, or other inputs using AI.
 | **[Pixverse](https://pixverse.ai)** | AI video creation platform with text-to-video, image-to-video, and video style transfer capabilities. | Free tier available | [Website](https://pixverse.ai) |
 | **[Haiper](https://haiper.ai)** | AI video generation with perceptual foundation models, supporting text-to-video and video animation. | Free tier available | [Website](https://haiper.ai) |
 | **[Genmo Mochi](https://www.genmo.ai)** | Open-source video generation with Mochi 1 model, supporting high-quality text-to-video synthesis. | Free tier + paid plans | [GitHub](https://github.com/genmoai/mochi) |
+| **[Giky API](https://gikyapi.com/)** | Hosted REST API for text-to-video and image-to-video with a shared asynchronous job workflow across supported models. | Paid, prepaid credits; per-second rates vary by model and settings | [Video API docs](https://gikyapi.com/docs/videos/) &bull; [Pricing](https://gikyapi.com/pricing/) |
 
 ## Video Editing & Clipping
 
